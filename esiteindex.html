@@ -1,0 +1,1044 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Primal Testosterone | Reclaim Your Edge</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;600;700;800;900&family=Roboto+Mono:wght@300;400;500&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --carbon-black: #0A0A0A;
+            --pure-white: #FFFFFF;
+            --primal-gold: #D4AF37;
+            --blood-red: #8B0000;
+            --accent-color: #D4AF37;
+            --gray-dark: #1A1A1A;
+            --gray-medium: #2A2A2A;
+            --gray-light: #888888;
+            --text-muted: #AAAAAA;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Roboto Mono', monospace;
+            background-color: var(--carbon-black);
+            color: var(--pure-white);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Inter Tight', sans-serif;
+            font-weight: 800;
+            line-height: 1.1;
+            letter-spacing: -0.02em;
+        }
+
+        .headline-xl {
+            font-size: clamp(2.5rem, 8vw, 5rem);
+            text-transform: uppercase;
+        }
+
+        .headline-lg {
+            font-size: clamp(1.8rem, 5vw, 3rem);
+            text-transform: uppercase;
+        }
+
+        .headline-md {
+            font-size: clamp(1.2rem, 3vw, 1.8rem);
+            text-transform: uppercase;
+        }
+
+        .body-text {
+            font-family: 'Roboto Mono', monospace;
+            font-size: clamp(0.9rem, 2vw, 1.1rem);
+            font-weight: 300;
+            letter-spacing: 0.02em;
+        }
+
+        .serif-quote {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        section {
+            padding: 100px 0;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+            opacity: 0.03;
+            pointer-events: none;
+            z-index: 1000;
+        }
+
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            padding: 20px 0;
+            z-index: 100;
+            background: linear-gradient(to bottom, rgba(10,10,10,0.95) 0%, rgba(10,10,10,0) 100%);
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Inter Tight', sans-serif;
+            font-weight: 900;
+            font-size: 1.2rem;
+            letter-spacing: 0.1em;
+            color: var(--accent-color);
+        }
+
+        .logo span {
+            color: var(--pure-white);
+        }
+
+        .nav-cta {
+            display: none;
+        }
+
+        @media (min-width: 768px) {
+            .nav-cta {
+                display: block;
+            }
+        }
+
+        .btn-primary {
+            display: inline-block;
+            background: var(--accent-color);
+            color: var(--carbon-black);
+            font-family: 'Inter Tight', sans-serif;
+            font-weight: 700;
+            font-size: 0.9rem;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            padding: 18px 40px;
+            border: none;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-primary::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+            transition: left 0.5s ease;
+        }
+
+        .btn-primary:hover::before {
+            left: 100%;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 40px rgba(212, 175, 55, 0.3);
+        }
+
+        .btn-secondary {
+            display: inline-block;
+            background: transparent;
+            color: var(--pure-white);
+            font-family: 'Inter Tight', sans-serif;
+            font-weight: 600;
+            font-size: 0.85rem;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            padding: 14px 30px;
+            border: 1px solid var(--gray-medium);
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .btn-secondary:hover {
+            border-color: var(--accent-color);
+            color: var(--accent-color);
+        }
+
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 120px 0 80px;
+            position: relative;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(ellipse at center top, rgba(212,175,55,0.05) 0%, transparent 50%);
+            pointer-events: none;
+        }
+
+        .hero-content {
+            max-width: 900px;
+        }
+
+        .hero-eyebrow {
+            font-family: 'Roboto Mono', monospace;
+            font-size: 0.75rem;
+            letter-spacing: 0.3em;
+            color: var(--accent-color);
+            text-transform: uppercase;
+            margin-bottom: 24px;
+            opacity: 0;
+            animation: fadeInUp 0.8s ease forwards;
+        }
+
+        .hero h1 {
+            margin-bottom: 30px;
+            opacity: 0;
+            animation: fadeInUp 0.8s ease 0.2s forwards;
+        }
+
+        .hero h1 .highlight {
+            color: var(--accent-color);
+            position: relative;
+        }
+
+        .hero-subheadline {
+            font-size: clamp(1rem, 2.5vw, 1.2rem);
+            color: var(--text-muted);
+            max-width: 700px;
+            margin: 0 auto 50px;
+            opacity: 0;
+            animation: fadeInUp 0.8s ease 0.4s forwards;
+        }
+
+        .hero-cta {
+            opacity: 0;
+            animation: fadeInUp 0.8s ease 0.6s forwards;
+        }
+
+        .video-wrapper {
+            margin-top: 60px;
+            opacity: 0;
+            animation: fadeInUp 0.8s ease 0.8s forwards;
+        }
+
+        .video-container {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+            border-radius: 12px;
+            overflow: hidden;
+            background: var(--gray-dark);
+            box-shadow: 0 40px 80px rgba(0,0,0,0.5);
+        }
+
+        .video-frame {
+            background: linear-gradient(to bottom, #2A2A2A 0%, #1A1A1A 100%);
+            padding: 12px 12px 0;
+            border-radius: 12px 12px 0 0;
+        }
+
+        .video-controls {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 12px;
+        }
+
+        .video-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+        }
+
+        .video-dot.red { background: #FF5F57; }
+        .video-dot.yellow { background: #FFBD2E; }
+        .video-dot.green { background: #28CA41; }
+
+        .video-thumbnail {
+            position: relative;
+            width: 100%;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            background: #000;
+            cursor: pointer;
+        }
+
+        .video-thumbnail img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease, filter 0.3s ease;
+        }
+
+        .video-thumbnail:hover img {
+            transform: scale(1.05);
+            filter: brightness(0.7);
+        }
+
+        .play-button {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 80px;
+            height: 80px;
+            background: rgba(212, 175, 55, 0.9);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+            z-index: 10;
+        }
+
+        .play-button svg {
+            width: 30px;
+            height: 30px;
+            margin-left: 5px;
+            fill: var(--carbon-black);
+        }
+
+        .video-thumbnail:hover .play-button {
+            background: rgba(212, 175, 55, 1);
+            transform: translate(-50%, -50%) scale(1.1);
+        }
+
+        .video-label {
+            background: var(--gray-dark);
+            padding: 16px;
+            text-align: center;
+            border-radius: 0 0 12px 12px;
+        }
+
+        .video-label span {
+            font-family: 'Roboto Mono', monospace;
+            font-size: 0.75rem;
+            letter-spacing: 0.2em;
+            color: var(--gray-light);
+            text-transform: uppercase;
+        }
+
+        .pain-section {
+            background: var(--carbon-black);
+            position: relative;
+        }
+
+        .pain-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--gray-medium), transparent);
+        }
+
+        .pain-intro {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 80px;
+        }
+
+        .pain-intro .section-label {
+            font-family: 'Roboto Mono', monospace;
+            font-size: 0.7rem;
+            letter-spacing: 0.4em;
+            color: var(--blood-red);
+            text-transform: uppercase;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        .pain-intro h2 {
+            margin-bottom: 30px;
+        }
+
+        .pain-intro p {
+            color: var(--text-muted);
+            font-size: 1.1rem;
+            line-height: 1.9;
+        }
+
+        .pain-intro .stat {
+            color: var(--accent-color);
+            font-weight: 500;
+        }
+
+        .pillars-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 40px;
+        }
+
+        @media (min-width: 768px) {
+            .pillars-grid {
+                grid-template-columns: repeat(3, 1fr);
+                gap: 30px;
+            }
+        }
+
+        .pillar-card {
+            background: linear-gradient(to bottom, var(--gray-dark), var(--carbon-black));
+            border: 1px solid var(--gray-medium);
+            padding: 40px 30px;
+            position: relative;
+            overflow: hidden;
+            transition: all 0.4s ease;
+        }
+
+        .pillar-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: var(--accent-color);
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.4s ease;
+        }
+
+        .pillar-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .pillar-card:hover {
+            border-color: var(--gray-light);
+            transform: translateY(-5px);
+        }
+
+        .pillar-number {
+            font-family: 'Inter Tight', sans-serif;
+            font-size: 4rem;
+            font-weight: 900;
+            color: var(--gray-medium);
+            line-height: 1;
+            margin-bottom: 20px;
+        }
+
+        .pillar-card h3 {
+            font-size: 1.1rem;
+            letter-spacing: 0.05em;
+            margin-bottom: 16px;
+            color: var(--pure-white);
+        }
+
+        .pillar-card p {
+            color: var(--gray-light);
+            font-size: 0.9rem;
+            line-height: 1.7;
+        }
+
+        .protocol-section {
+            background: var(--gray-dark);
+            position: relative;
+        }
+
+        .protocol-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.02'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+            pointer-events: none;
+        }
+
+        .protocol-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .protocol-header .section-label {
+            font-family: 'Roboto Mono', monospace;
+            font-size: 0.7rem;
+            letter-spacing: 0.4em;
+            color: var(--accent-color);
+            text-transform: uppercase;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        .protocol-header p {
+            color: var(--text-muted);
+            max-width: 600px;
+            margin: 20px auto 0;
+        }
+
+        .protocol-header .emphasis {
+            color: var(--pure-white);
+            font-weight: 500;
+        }
+
+        .protocol-grid {
+            display: grid;
+            gap: 20px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .protocol-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 24px;
+            background: rgba(10,10,10,0.6);
+            border: 1px solid var(--gray-medium);
+            padding: 30px;
+            transition: all 0.3s ease;
+        }
+
+        .protocol-item:hover {
+            border-color: var(--accent-color);
+            background: rgba(10,10,10,0.9);
+        }
+
+        .protocol-icon {
+            flex-shrink: 0;
+            width: 50px;
+            height: 50px;
+            background: var(--accent-color);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .protocol-icon svg {
+            width: 24px;
+            height: 24px;
+            fill: var(--carbon-black);
+        }
+
+        .protocol-content h3 {
+            font-size: 1rem;
+            letter-spacing: 0.05em;
+            margin-bottom: 8px;
+        }
+
+        .protocol-content p {
+            color: var(--gray-light);
+            font-size: 0.9rem;
+        }
+
+        .quote-section {
+            padding: 120px 0;
+            text-align: center;
+            position: relative;
+            background: var(--carbon-black);
+        }
+
+        .quote-section::before,
+        .quote-section::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            right: 0;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--gray-medium), transparent);
+        }
+
+        .quote-section::before { top: 0; }
+        .quote-section::after { bottom: 0; }
+
+        .quote-mark {
+            font-size: 8rem;
+            line-height: 1;
+            color: var(--gray-medium);
+            font-family: 'Playfair Display', serif;
+            margin-bottom: -40px;
+        }
+
+        .quote-text {
+            font-size: clamp(1.5rem, 4vw, 2.5rem);
+            max-width: 900px;
+            margin: 0 auto 30px;
+            line-height: 1.4;
+        }
+
+        .quote-attribution {
+            font-family: 'Roboto Mono', monospace;
+            font-size: 0.8rem;
+            letter-spacing: 0.2em;
+            color: var(--accent-color);
+            text-transform: uppercase;
+        }
+
+        .final-cta-section {
+            padding: 120px 0 150px;
+            text-align: center;
+            background: linear-gradient(to bottom, var(--carbon-black) 0%, #0F0F0F 100%);
+            position: relative;
+        }
+
+        .final-cta-section::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(212,175,55,0.05) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        .final-cta-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .final-cta-content h2 {
+            margin-bottom: 20px;
+        }
+
+        .final-cta-content p {
+            color: var(--text-muted);
+            font-size: 1.1rem;
+            margin-bottom: 40px;
+        }
+
+        .final-cta-content p .highlight {
+            color: var(--pure-white);
+        }
+
+        .cta-guarantee {
+            margin-top: 30px;
+            font-size: 0.8rem;
+            color: var(--gray-light);
+        }
+
+        .cta-guarantee svg {
+            display: inline-block;
+            vertical-align: middle;
+            margin-right: 8px;
+            fill: var(--accent-color);
+        }
+
+        .footer {
+            background: var(--carbon-black);
+            border-top: 1px solid var(--gray-medium);
+            padding: 40px 0;
+            text-align: center;
+        }
+
+        .footer p {
+            font-size: 0.75rem;
+            color: var(--gray-light);
+            letter-spacing: 0.1em;
+        }
+
+        .footer-links {
+            margin-top: 20px;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+        }
+
+        .footer-links a {
+            font-size: 0.7rem;
+            color: var(--gray-light);
+            text-decoration: none;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--accent-color);
+        }
+
+        .sticky-cta {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(10,10,10,0.95);
+            backdrop-filter: blur(10px);
+            padding: 16px 20px;
+            z-index: 99;
+            border-top: 1px solid var(--gray-medium);
+            transform: translateY(100%);
+            transition: transform 0.3s ease;
+        }
+
+        .sticky-cta.visible {
+            transform: translateY(0);
+        }
+
+        .sticky-cta .btn-primary {
+            width: 100%;
+            text-align: center;
+            padding: 16px;
+        }
+
+        @media (max-width: 767px) {
+            .sticky-cta {
+                display: block;
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.4);
+            }
+            50% {
+                box-shadow: 0 0 0 15px rgba(212, 175, 55, 0);
+            }
+        }
+
+        .btn-primary.pulse {
+            animation: pulse 2s infinite;
+        }
+
+        .fade-in {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 0.8s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        @media (max-width: 767px) {
+            section {
+                padding: 70px 0;
+            }
+
+            .hero {
+                padding: 100px 0 60px;
+            }
+
+            .video-wrapper {
+                margin-top: 40px;
+            }
+
+            .pillar-card {
+                padding: 30px 24px;
+            }
+
+            .protocol-item {
+                flex-direction: column;
+                gap: 16px;
+            }
+
+            .quote-mark {
+                font-size: 5rem;
+                margin-bottom: -25px;
+            }
+
+            .final-cta-section {
+                padding-bottom: 120px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">PRIMAL<span>_T</span></div>
+                <a href="https://superprofile.bio?referralCode=sJcYvI&referralType=creatorReferral&source=referralPage" class="btn-secondary nav-cta">Join Protocol</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <span class="hero-eyebrow">The 14-Day Reset Protocol</span>
+                
+                <h1 class="headline-xl">
+                    YOUR ANCESTORS HAD MORE <span class="highlight">TESTOSTERONE</span> THAN YOU DO.
+                </h1>
+                
+                <p class="hero-subheadline body-text">
+                    Modern life is a calculated attack on your masculinity. The food, the light, the screen in your hand—it's all designed to keep you sedated. <strong>Reclaim your edge. Return to your Primal Baseline.</strong>
+                </p>
+                
+                <div class="hero-cta">
+                    <a href="https://superprofile.bio?referralCode=sJcYvI&referralType=creatorReferral&source=referralPage" class="btn-primary pulse">Join The Protocol</a>
+                </div>
+
+                <div class="video-wrapper">
+                    <div class="video-container">
+                        <div class="video-frame">
+                            <div class="video-controls">
+                                <span class="video-dot red"></span>
+                                <span class="video-dot yellow"></span>
+                                <span class="video-dot green"></span>
+                            </div>
+                            <div class="video-thumbnail" onclick="window.open('https://www.youtube.com/watch?v=zwpnzc-JdIw', '_blank')">
+                                <img src="https://img.youtube.com/vi/zwpnzc-JdIw/maxresdefault.jpg" alt="Watch Video" onerror="this.src='https://img.youtube.com/vi/zwpnzc-JdIw/hqdefault.jpg'">
+                                <div class="play-button">
+                                    <svg viewBox="0 0 24 24">
+                                        <path d="M8 5v14l11-7z"/>
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="video-label">
+                            <span>▶ Click to Watch: The Mindset of the High-Performance Man</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="pain-section">
+        <div class="container">
+            <div class="pain-intro fade-in">
+                <span class="section-label">// The Truth</span>
+                <h2 class="headline-lg">You Are Living In A Biological Cage.</h2>
+                <p class="body-text">
+                    Average testosterone levels have dropped <span class="stat">1% every year since 1980</span>. You aren't "tired" or "unmotivated"—you are <em>biologically suppressed</em>. This is not a conspiracy. It's documented science.
+                </p>
+            </div>
+
+            <div class="pillars-grid">
+                <div class="pillar-card fade-in">
+                    <div class="pillar-number">01</div>
+                    <h3>The Estrogenic Environment</h3>
+                    <p>Xenoestrogens in plastics, pesticides in your food, and fluoride in your water are actively suppressing your hormonal function. Your body is under chemical siege.</p>
+                </div>
+
+                <div class="pillar-card fade-in">
+                    <div class="pillar-number">02</div>
+                    <h3>The Dopamine Trap</h3>
+                    <p>Infinite scrolling, pornography, and instant gratification have hijacked your reward circuitry. Your drive is being drained before you can direct it toward conquest.</p>
+                </div>
+
+                <div class="pillar-card fade-in">
+                    <div class="pillar-number">03</div>
+                    <h3>The Sedentary Death</h3>
+                    <p>Your body was engineered for battle, hunting, and physical dominance. Instead, you sit for 12 hours a day. Your biology has forgotten what it was built for.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="protocol-section">
+        <div class="container">
+            <div class="protocol-header fade-in">
+                <span class="section-label">// The Solution</span>
+                <h2 class="headline-lg">Primal Testosterone: The 14-Day Reset</h2>
+                <p class="body-text">
+                    This is not a "fitness course." It is a <span class="emphasis">physiological strike</span>. A calculated protocol to reverse years of biological suppression in 14 focused days.
+                </p>
+            </div>
+
+            <div class="protocol-grid">
+                <div class="protocol-item fade-in">
+                    <div class="protocol-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                            <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/>
+                        </svg>
+                    </div>
+                    <div class="protocol-content">
+                        <h3 class="headline-md">The Nutritional Blueprint</h3>
+                        <p>Precise food protocols engineered to fuel androgenic hormone production. No generic "eat clean" advice—specific compounds that trigger testosterone synthesis.</p>
+                    </div>
+                </div>
+
+                <div class="protocol-item fade-in">
+                    <div class="protocol-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                            <path d="M13 3L4 14H11L10 21L19 10H12L13 3Z"/>
+                        </svg>
+                    </div>
+                    <div class="protocol-content">
+                        <h3 class="headline-md">The Primal Movement</h3>
+                        <p>Short, high-intensity triggers designed to spike testosterone and growth hormone. Maximum hormonal impact with minimal time investment.</p>
+                    </div>
+                </div>
+
+                <div class="protocol-item fade-in">
+                    <div class="protocol-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                            <path d="M12 2C6.5 2 2 6.5 2 12S6.5 22 12 22 22 17.5 22 12 17.5 2 12 2M12 20C7.59 20 4 16.41 4 12S7.59 4 12 4 20 7.59 20 12 16.41 20 12 20M12.5 7H11V13L16.2 16.2L17 14.9L12.5 12.2V7Z"/>
+                        </svg>
+                    </div>
+                    <div class="protocol-content">
+                        <h3 class="headline-md">The Circadian Reset</h3>
+                        <p>Align your biological clock with the sun. Strategic light exposure, sleep optimization, and timing protocols to maximize natural hormone production.</p>
+                    </div>
+                </div>
+
+                <div class="protocol-item fade-in">
+                    <div class="protocol-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                            <path d="M12 5.5A3.5 3.5 0 0 1 15.5 9A3.5 3.5 0 0 1 12 12.5A3.5 3.5 0 0 1 8.5 9A3.5 3.5 0 0 1 12 5.5M5 8C5.56 8 6.08 8.15 6.53 8.42C6.38 9.85 6.8 11.27 7.66 12.38C7.16 13.34 6.16 14 5 14A3 3 0 0 1 2 11A3 3 0 0 1 5 8M19 8A3 3 0 0 1 22 11A3 3 0 0 1 19 14C17.84 14 16.84 13.34 16.34 12.38C17.2 11.27 17.62 9.85 17.47 8.42C17.92 8.15 18.44 8 19 8M5.5 18.25C5.5 16.18 8.41 14.5 12 14.5C15.59 14.5 18.5 16.18 18.5 18.25V20H5.5V18.25M0 20V18.5C0 17.11 1.89 15.94 4.45 15.6C3.86 16.28 3.5 17.22 3.5 18.25V20H0M24 20H20.5V18.25C20.5 17.22 20.14 16.28 19.55 15.6C22.11 15.94 24 17.11 24 18.5V20Z"/>
+                        </svg>
+                    </div>
+                    <div class="protocol-content">
+                        <h3 class="headline-md">The Accountability War Room</h3>
+                        <p>Private access to a brotherhood of men walking the same path. No excuses. No weakness. Daily check-ins and direct accountability.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="quote-section">
+        <div class="container">
+            <div class="quote-mark">"</div>
+            <blockquote class="quote-text serif-quote fade-in">
+                A man without the drive to conquer is simply a spectator in his own life. You don't find testosterone; you earn it through discipline.
+            </blockquote>
+            <p class="quote-attribution">— The Primal Protocol</p>
+        </div>
+    </section>
+
+    <section class="final-cta-section">
+        <div class="container">
+            <div class="final-cta-content fade-in">
+                <h2 class="headline-lg">Take Back Your Real Self.</h2>
+                <p class="body-text">
+                    <span class="highlight">14 days</span> to change your chemistry.<br>
+                    A lifetime to conquer.
+                </p>
+                <a href="https://superprofile.bio?referralCode=sJcYvI&referralType=creatorReferral&source=referralPage" class="btn-primary pulse">Start The Protocol Now</a>
+                <p class="cta-guarantee">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24">
+                        <path d="M12 1L3 5V11C3 16.55 6.84 21.74 12 23C17.16 21.74 21 16.55 21 11V5L12 1M10 17L6 13L7.41 11.59L10 14.17L16.59 7.58L18 9L10 17Z"/>
+                    </svg>
+                    Immediate access upon joining
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2024 PRIMAL TESTOSTERONE. ALL RIGHTS RESERVED.</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <div class="sticky-cta" id="sticky-cta">
+        <a href="https://superprofile.bio?referralCode=sJcYvI&referralType=creatorReferral&source=referralPage" class="btn-primary">Join The Protocol</a>
+    </div>
+
+    <script>
+        const stickyCta = document.getElementById('sticky-cta');
+        const heroSection = document.querySelector('.hero');
+        
+        function handleStickyCta() {
+            const heroBottom = heroSection.getBoundingClientRect().bottom;
+            if (heroBottom < 0) {
+                stickyCta.classList.add('visible');
+            } else {
+                stickyCta.classList.remove('visible');
+            }
+        }
+        
+        window.addEventListener('scroll', handleStickyCta);
+        handleStickyCta();
+
+        const fadeElements = document.querySelectorAll('.fade-in');
+        
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+        
+        fadeElements.forEach(el => observer.observe(el));
+
+        const header = document.querySelector('.header');
+        
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 100) {
+                header.style.background = 'rgba(10,10,10,0.98)';
+            } else {
+                header.style.background = 'linear-gradient(to bottom, rgba(10,10,10,0.95) 0%, rgba(10,10,10,0) 100%)';
+            }
+        });
+
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const heroContent = document.querySelector('.hero-content');
+            
+            if (heroContent && scrolled < window.innerHeight) {
+                heroContent.style.transform = `translateY(${scrolled * 0.15}px)`;
+                heroContent.style.opacity = 1 - (scrolled / window.innerHeight) * 0.5;
+            }
+        });
+    </script>
+
+</body>
+</html>
